@@ -3,7 +3,7 @@
 
 ## Contributors
 
-Seven teams contributed to this course project. The profiles below represent contributors identified in the main branch history.
+Seven teams contributed to this course project. The six accounts below belong to representatives who posted updates on behalf of their groups. Other classmates also contributed.
 
 <table>
   <tr>
